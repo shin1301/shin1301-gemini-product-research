@@ -1,0 +1,1 @@
+# shin1301-gemini-product-research
